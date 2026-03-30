@@ -1,0 +1,15 @@
+{
+    "dataset_name": "Summary Medalhas",
+    "source": "Join Hist + 2024",
+    "description": "Dataset consolidado para BI",
+    "main_fields": [
+        "year",
+        "country",
+        "gold",
+        "silver",
+        "bronze",
+        "total"
+    ],
+    "collection_date": "2024-05-20",
+    "notes": "Processado automaticamente via script"
+}

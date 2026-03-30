@@ -1,0 +1,18 @@
+{
+    "dataset_name": "Historico Medalhas",
+    "source": "Olympedia",
+    "description": "Histórico de 1896 a 2022",
+    "main_fields": [
+        "year",
+        "edition",
+        "edition_id",
+        "country",
+        "country_noc",
+        "gold",
+        "silver",
+        "bronze",
+        "total"
+    ],
+    "collection_date": "2024-05-20",
+    "notes": "Processado automaticamente via script"
+}

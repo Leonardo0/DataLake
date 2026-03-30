@@ -1,0 +1,16 @@
+{
+    "dataset_name": "Paris 2024",
+    "source": "IOC",
+    "description": "Medalhas tempo real Paris 2024",
+    "main_fields": [
+        "country_code",
+        "country",
+        "country_long",
+        "Gold Medal",
+        "Silver Medal",
+        "Bronze Medal",
+        "Total"
+    ],
+    "collection_date": "2024-05-20",
+    "notes": "Processado automaticamente via script"
+}
